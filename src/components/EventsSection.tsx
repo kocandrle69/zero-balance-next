@@ -5,6 +5,7 @@ import styles from './EventsSection.module.css'
 import { useLang } from '../contexts/LangContext'
 import { useScrollRevealAll } from '../hooks/useScrollReveal'
 import { FEATURED_VIDEO_IDS } from './MediaSection'
+import { GURUDEV_VISIT_ANNOUNCED } from '../lib/gurudevVisit'
 
 const BREVO_API_KEY = process.env.NEXT_PUBLIC_BREVO_API_KEY ?? ''
 
@@ -321,8 +322,10 @@ export default function EventsSection() {
         </h2>
       </div>
 
+      {/* Karta návštěvy Gurudeva 2027 — viz lib/gurudevVisit.ts. Bez ní
+          zbývají přesně tři karty = jeden řádek mřížky. */}
       <div className={styles.eventsGrid}>
-        <GurudevCard cs={cs} hi={hi} fr={fr} es={es} de={de} />
+        {GURUDEV_VISIT_ANNOUNCED && <GurudevCard cs={cs} hi={hi} fr={fr} es={es} de={de} />}
         {EVENTS.map((ev, i) => {
           // Dhyan Sadhana odkazuje na naše vlastní vícejazyčné video (stejná
           // mapa jako homepage hero a karta "Meditace" v Aktivitách), ne na

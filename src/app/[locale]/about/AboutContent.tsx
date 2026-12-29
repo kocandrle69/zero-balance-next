@@ -8,6 +8,7 @@ import { useLang } from '../../../contexts/LangContext'
 import styles from '../../../components/subpage.module.css'
 import IMG from '../../../lib/images'
 import { Link } from '../../../i18n/navigation'
+import { GURUDEV_VISIT_ANNOUNCED } from '../../../lib/gurudevVisit'
 
 const CONTENT = {
   en: {
@@ -293,7 +294,8 @@ export default function AboutContent() {
             <h2 className={styles.sectionHead}>{C.gurudevHead}</h2>
             <p>{C.gurudevP1}</p>
             <p>{C.gurudevP2}</p>
-            <p>{C.gurudevP3}</p>
+            {/* věta o návštěvě 2027 — viz lib/gurudevVisit.ts */}
+            {GURUDEV_VISIT_ANNOUNCED && <p>{C.gurudevP3}</p>}
           </section>
 
           <section className={`${styles.section} ${styles.personFloat} ${styles.personFloatReverse}`}>
