@@ -18,17 +18,10 @@ import type { Lang } from '../lib/translations'
  * Videa, která jsou na YouTube soukromá, takže se nepřehrají — na /media se
  * nevykreslují. Záznamy ve VIDEOS zůstávají (indexy VIDEOS[0..2] čte úvodní
  * stránka); až budou videa zase veřejná, stačí je odsud odebrat.
- * 12/2026: série Moudrost Indie se Senseiem Rajeevem Sinhou.
+ * 12/2026: série Moudrost Indie byla krátce soukromá, teď je zase veřejná
+ * (kanál Yogi Sensei), proto je seznam prázdný.
  */
-export const HIDDEN_VIDEO_IDS = new Set<string>([
-  'rOTNqc8BbHw', // Video lekce se Sensei Rajeev Sinhou
-  'OzXzXRVnFvc', // Finding a Complete Master
-  'OxrFgXqKYFg', // Kontrola nad prvky přírody
-  'L17tfQvwT_I', // Lekce 4
-  '3zmenJyvr7o', // Religion is Coded Human Expression
-  '_Yt0UzvmfG8', // Science is the Law of Nature
-  'b4RmE7bxkJ4', // Jak nejlépe pokročit v sadhně?
-])
+export const HIDDEN_VIDEO_IDS = new Set<string>([])
 
 export const FEATURED_VIDEO_IDS: Partial<Record<Lang, string>> = {
   cs: 'ecW7BPL30eQ',
