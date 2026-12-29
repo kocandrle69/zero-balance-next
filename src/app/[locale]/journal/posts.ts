@@ -57,13 +57,12 @@ export interface PostMeta {
 export const POSTS: PostMeta[] = [
   {
     // Sborník šesti článků z rozhovorů se zahraničními žáky (červenec 2022) —
-    // zatím jen cs, na dev ke schválení. Obálka: ilustrace chrámu s meditačním
-    // polštářem (mango odkazuje na "pokus s mangem" v kapitole 3).
+    // zatím jen cs, na dev ke schválení. Obálka: portrét Gurudeva (Gurudev-6).
     slug: 'rozhovory-2022',
     date: '2026-12-29',
-    cover: '/images/Chram.webp',
-    // výš by socha Buddhy přišla o hlavu
-    coverPos: 'center 8%',
+    cover: '/images/Gurudev-6.jpg',
+    // 35 % = oči a tilak nad titulkem (0 % jen turban, 50 % uřízne oči)
+    coverPos: 'center 35%',
     langs: ['cs'],
     meta: {
       cs: {
@@ -81,7 +80,7 @@ export const POSTS: PostMeta[] = [
     slug: 'sila-sakti',
     date: '2026-10-22',
     cover: '/images/Gurudev-5.jpg',
-    coverPos: 'center 20%',
+    coverPos: 'center 50%',
     langs: ['cs', 'en', 'hi', 'fr', 'es', 'de'],
     meta: {
       cs: {
@@ -161,7 +160,7 @@ export const POSTS: PostMeta[] = [
     slug: 'otazky-a-odpovedi',
     date: '2026-09-21',
     cover: '/images/Gurudev_call.png',
-    coverPos: 'center 20%',
+    coverPos: 'center 50%',
     langs: ['cs', 'en', 'hi', 'fr', 'es', 'de'],
     meta: {
       cs: {
@@ -228,7 +227,7 @@ export const POSTS: PostMeta[] = [
     slug: 'cesta-proti-proudu',
     date: '2026-09-14',
     cover: '/images/Jiri_Sensei.jpg',
-    coverPos: 'center 25%',
+    coverPos: 'center 50%',
     langs: ['cs', 'en', 'hi', 'fr', 'es', 'de'],
     meta: {
       cs: {
@@ -625,7 +624,7 @@ export const POSTS: PostMeta[] = [
     cover: '/images/india-2026/andrea/full/028.webp',
     // Crop od úplně vršku zdrojové fotky — 'center 50%' (výchozí) i
     // 'center 20%' řezaly přímo přes obličeje dětí uprostřed záběru.
-    coverPos: 'center 0%',
+    coverPos: 'center 50%',
     wide: true,
     // langs zde neznamená "tělo článku existuje jako .md v tomhle jazyce"
     // (bharat-2026 nemá .md tělo vůbec, viz BODIES v JournalPost.tsx) —
@@ -822,7 +821,7 @@ export const POSTS: PostMeta[] = [
     slug: 'guru-purnima-2026',
     date: '2026-07-29',
     cover: '/images/Journal-Photo1.jpg',
-    coverPos: 'center 40%',
+    coverPos: 'center 50%',
     langs: ['cs', 'en', 'hi', 'fr', 'es', 'de'],
     meta: {
       cs: {
