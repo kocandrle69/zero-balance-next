@@ -56,14 +56,14 @@ export interface PostMeta {
 
 export const POSTS: PostMeta[] = [
   {
-    // Sborník šesti článků z rozhovorů se zahraničními žáky (červenec 2022) —
-    // zatím jen cs, na dev ke schválení. Obálka: portrét Gurudeva (Gurudev-6).
+    // Sborník šesti článků z rozhovorů se zahraničními žáky (červenec 2022).
+    // Obálka: portrét Gurudeva (Gurudev-6).
     slug: 'rozhovory-2022',
     date: '2026-12-29',
     cover: '/images/Gurudev-6.jpg',
     // 35 % = oči a tilak nad titulkem (0 % jen turban, 50 % uřízne oči)
     coverPos: 'center 35%',
-    langs: ['cs'],
+    langs: ['cs', 'en', 'hi', 'fr', 'es', 'de'],
     meta: {
       cs: {
         rubric: 'Promluvy - Gurudév',
@@ -73,6 +73,52 @@ export const POSTS: PostMeta[] = [
           v červenci 2022 navštívili v Indii — o tantře jako řádu, o životě a těle,
           o mysli, o roli, kterou jsme dostali, o čtyřech dluzích a o touze mít věci
           pod kontrolou.`,
+      },
+      en: {
+        rubric: 'Discourses - Gurudev',
+        title: "Gurudev's Talks",
+        titleEm: 'Conversations with Disciples from Abroad (2022)',
+        perex: `Six articles from Gurudev's conversations with disciples from abroad who
+          visited him in India in July 2022 — on tantra as order, on life and the body,
+          on the mind, on the role we have been given, on the four debts and on the
+          desire to keep things under control.`,
+      },
+      hi: {
+        rubric: 'प्रवचन - गुरुदेव',
+        title: 'गुरुदेव के प्रवचन',
+        titleEm: 'विदेशी शिष्यों के साथ बातचीत (2022)',
+        perex: `गुरुदेव की उन विदेशी शिष्यों के साथ हुई बातचीत पर आधारित छह लेख, जो जुलाई
+          2022 में भारत में उनसे मिलने आए थे — व्यवस्था के रूप में तंत्र पर, जीवन और
+          शरीर पर, मन पर, हमें मिली भूमिका पर, चार ऋणों पर, और चीज़ों को नियंत्रण में
+          रखने की चाह पर।`,
+      },
+      fr: {
+        rubric: 'Discours - Gurudev',
+        title: 'Les discours de Gurudev',
+        titleEm: 'Entretiens avec des disciples étrangers (2022)',
+        perex: `Six articles tirés des entretiens de Gurudev avec des disciples étrangers
+          venus lui rendre visite en Inde en juillet 2022 — sur le tantra comme ordre,
+          sur la vie et le corps, sur le mental, sur le rôle qui nous a été donné, sur
+          les quatre dettes et sur le désir de tout contrôler.`,
+      },
+      es: {
+        rubric: 'Discursos - Gurudev',
+        title: 'Discursos de Gurudev',
+        titleEm: 'Conversaciones con discípulos extranjeros (2022)',
+        perex: `Seis artículos a partir de las conversaciones de Gurudev con discípulos
+          extranjeros que lo visitaron en la India en julio de 2022 — sobre el tantra
+          como orden, sobre la vida y el cuerpo, sobre la mente, sobre el papel que nos
+          ha tocado, sobre las cuatro deudas y sobre el deseo de tener las cosas bajo
+          control.`,
+      },
+      de: {
+        rubric: 'Diskurse - Gurudev',
+        title: 'Gurudevs Vorträge',
+        titleEm: 'Gespräche mit Schülern aus dem Ausland (2022)',
+        perex: `Sechs Beiträge aus Gesprächen Gurudevs mit Schülern aus dem Ausland, die
+          ihn im Juli 2022 in Indien besuchten — über Tantra als Ordnung, über Leben und
+          Körper, über den Geist, über die Rolle, die wir bekommen haben, über die vier
+          Schulden und über den Wunsch, die Dinge unter Kontrolle zu haben.`,
       },
     },
   },
