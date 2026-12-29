@@ -14,6 +14,22 @@ import type { Lang } from '../lib/translations'
  * zatím neřešíme). Chybějící jazyk (fr/es/de) padá na EN, stejný vzor jako
  * FORM_EMBEDS na registrační stránce.
  */
+/**
+ * Videa, která jsou na YouTube soukromá, takže se nepřehrají — na /media se
+ * nevykreslují. Záznamy ve VIDEOS zůstávají (indexy VIDEOS[0..2] čte úvodní
+ * stránka); až budou videa zase veřejná, stačí je odsud odebrat.
+ * 12/2026: série Moudrost Indie se Senseiem Rajeevem Sinhou.
+ */
+export const HIDDEN_VIDEO_IDS = new Set<string>([
+  'rOTNqc8BbHw', // Video lekce se Sensei Rajeev Sinhou
+  'OzXzXRVnFvc', // Finding a Complete Master
+  'OxrFgXqKYFg', // Kontrola nad prvky přírody
+  'L17tfQvwT_I', // Lekce 4
+  '3zmenJyvr7o', // Religion is Coded Human Expression
+  '_Yt0UzvmfG8', // Science is the Law of Nature
+  'b4RmE7bxkJ4', // Jak nejlépe pokročit v sadhně?
+])
+
 export const FEATURED_VIDEO_IDS: Partial<Record<Lang, string>> = {
   cs: 'ecW7BPL30eQ',
   en: 'NRKYT71L7zs',
