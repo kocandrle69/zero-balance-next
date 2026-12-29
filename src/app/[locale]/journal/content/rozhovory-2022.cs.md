@@ -6,6 +6,8 @@
 
 *Slovo tantra v mnoha lidech vyvolává strach. Gurudév však ukazuje, že znamená prostý a pravidelný řád.*
 
+[Sledovat záznam rozhovoru z 16. července 2022 na YouTube](https://www.youtube.com/watch?v=Yd1BhR9PnU8)
+
 Slovo tantra je samo o sobě úplné. Ke kterému slovu ho připojíte, tam se ukáže řád (*vjavasthá*).
 
 **Rádžtantra** je monarchie.
@@ -59,6 +61,8 @@ Kdyby vám někdo řekl, že se během roku zřítí budovy, zemřou miliony lid
 *(Rozhovory se zahraničními žáky, 8. července 2022)*
 
 *O rozdílu mezi životem a tělem, o karmabhógu jako kořeni nemocí a o tom, proč je lidské zrození vzácné jen v jediném ohledu.*
+
+[Sledovat záznam rozhovoru z 8. července 2022 na YouTube](https://www.youtube.com/watch?v=2dADmQbSdYY)
 
 ### Dvě různé věci
 
@@ -126,6 +130,10 @@ Gurudév zmiňuje obojí:
 
 *O povaze mysli, proč je boj s ní marný, o dvou jediných činnostech, které mysl vykonává, a o malém pokusu s mangem.*
 
+[Sledovat záznam rozhovoru z 8. července 2022 na YouTube](https://www.youtube.com/watch?v=2dADmQbSdYY)
+
+[Sledovat záznam rozhovoru z 16. července 2022 na YouTube](https://www.youtube.com/watch?v=Yd1BhR9PnU8)
+
 ### Otěže nejsou v našich rukou
 
 Během dne myslíme tisíckrát. Mysl se nezastaví a myšlenky také ne. Když se myšlenky nezastavují, otěže nejsou v našich rukou.
@@ -167,6 +175,8 @@ Přání, myšlenky, očekávání, vzpomínky, minulost ani budoucnost — ani 
 *(Rozhovory se zahraničními žáky, 8. července 2022)*
 
 *O scénáři, který jsme nepsali, o jediné svobodě, kterou máme, o nejvyšší moci bez středu a o tom, jak poznat správnou cestu.*
+
+[Sledovat záznam rozhovoru z 8. července 2022 na YouTube](https://www.youtube.com/watch?v=2dADmQbSdYY)
 
 ### Nic z toho nevíme
 
@@ -210,6 +220,8 @@ Gurudév odpovídá, že nejvyšší moc nás nepostrkuje dopředu ani dozadu, n
 
 *Co jsme dostali od předků a co předáváme dál — o čtyřech dluzích, které tradice zná, a o tom, proč je dluh vůči předkům ten nejnebezpečnější.*
 
+[Sledovat záznam rozhovoru z 9. července 2022 na YouTube](https://www.youtube.com/watch?v=aHE-DiIeJ1g)
+
 ### Vděčnost a nevděk
 
 Rozhovor otevírá jeden z pořadatelů: kdyby svět jasně rozuměl tomu, co je *krtagjatá* (vděčnost) a *krtaghnatá* (nevděk), a jakou karmu nevděk vytváří, lidé by se probudili ke své odpovědnosti vůči společnosti, národu i lidstvu. Gurudév na to navazuje otázkou: to, co jsme dostali od rodičů a od společnosti, máme předat další generaci. Předáme to rozmnožené? Zmenšené? Nebo vůbec? Dnes to vypadá, že nepředáváme vůbec nic.
@@ -247,6 +259,8 @@ Tlumočník Gurudévovu myšlenku shrnuje takto: ve chvíli, kdy se narodíme, j
 *(Rozhovory se zahraničními žáky, 9. července 2022)*
 
 *O touze mít věci pod kontrolou — o tom, proč je kontrola proti přírodě, odkud se bere schopnost vidět budoucnost a jaký smysl má takové vidění.*
+
+[Sledovat záznam rozhovoru z 9. července 2022 na YouTube](https://www.youtube.com/watch?v=aHE-DiIeJ1g)
 
 ### Vidět dřív, než se to stane
 
