@@ -56,6 +56,27 @@ export interface PostMeta {
 
 export const POSTS: PostMeta[] = [
   {
+    // Sborník šesti článků z rozhovorů se zahraničními žáky (červenec 2022) —
+    // zatím jen cs, na dev ke schválení. Obálka je provizorní (portrét
+    // z roku 2026, ne z rozhovorů).
+    slug: 'rozhovory-2022',
+    date: '2026-12-29',
+    cover: '/images/Gurudev-6.jpg',
+    coverPos: 'center 20%',
+    langs: ['cs'],
+    meta: {
+      cs: {
+        rubric: 'Promluvy - Gurudév',
+        title: 'Gurudévovy promluvy',
+        titleEm: 'Rozhovory se zahraničními žáky (2022)',
+        perex: `Šest článků z rozhovorů Gurudéva se zahraničními žáky, kteří ho
+          v červenci 2022 navštívili v Indii — o tantře jako řádu, o životě a těle,
+          o mysli, o roli, kterou jsme dostali, o čtyřech dluzích a o touze mít věci
+          pod kontrolou.`,
+      },
+    },
+  },
+  {
     slug: 'sila-sakti',
     date: '2026-10-22',
     cover: '/images/Gurudev-5.jpg',
