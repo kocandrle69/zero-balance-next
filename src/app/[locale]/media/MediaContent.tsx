@@ -5,7 +5,7 @@ import { useSearchParams } from 'next/navigation'
 import { useLang } from '../../../contexts/LangContext'
 import Navbar from '../../../components/Navbar'
 import Footer from '../../../components/Footer'
-import { VIDEOS as ALL_VIDEOS, CATEGORIES, FEATURED_VIDEO_IDS, watchUrl, type VideoCategory } from '../../../components/MediaSection'
+import { VIDEOS as ALL_VIDEOS, CATEGORIES, FEATURED_VIDEO_IDS, HIDDEN_VIDEO_IDS, watchUrl, type VideoCategory } from '../../../components/MediaSection'
 import { Link } from '../../../i18n/navigation'
 import { getPost, getMeta, toPostLang } from '../journal/posts'
 import { INDIA_2026 } from '../journal/gallery/india2026'
@@ -36,7 +36,7 @@ export default function MediaContent() {
   // jazyk — stejně jako na úvodní stránce vyměníme id podle jazyka webu.
   const VIDEOS = ALL_VIDEOS.map((v, i) =>
     i === 0 ? { ...v, id: FEATURED_VIDEO_IDS[lang] ?? FEATURED_VIDEO_IDS.en! } : v
-  )
+  ).filter(v => !HIDDEN_VIDEO_IDS.has(v.id)) // soukromá videa, viz MediaSection.tsx
   const searchParams = useSearchParams()
   const categoryParam = searchParams.get('category')
   const parsedCats = categoryParam
