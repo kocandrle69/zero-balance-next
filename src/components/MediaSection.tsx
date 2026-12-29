@@ -1095,7 +1095,11 @@ export default function MediaSection() {
   // Featured video existuje jako tři samostatná nahrání (cs/en/hi) — jen
   // .id se mění podle jazyka, titulek/popis/datum zůstávají ze VIDEOS[0].
   const featured = { ...VIDEOS[0], id: FEATURED_VIDEO_IDS[lang] ?? FEATURED_VIDEO_IDS.en! }
-  const preview  = VIDEOS.slice(1, 3)
+  // preview[0] býval VIDEOS[1] (rOTNqc8BbHw, série Moudrost Indie), který je
+  // od 12/2026 na YouTube soukromý — na úvodní stránce místo něj Sensei Talks
+  // "Proč nestačí jen vědět?". Na /media mrtvé odkazy zatím zůstávají.
+  const HOMEPAGE_WISDOM_ID = 'sA8Y9P8uGeY'
+  const preview  = [VIDEOS.find(v => v.id === HOMEPAGE_WISDOM_ID) ?? VIDEOS[1], VIDEOS[2]]
 
   const vTitle = (v: typeof VIDEOS[0]) => hi ? v.titleHI : cs ? v.titleCS : fr ? v.titleFR : es ? v.titleES : de ? v.titleDE : v.titleEN
   const vDesc  = (v: typeof VIDEOS[0]) => hi ? v.descHI : cs ? v.descCS : fr ? v.descFR : es ? v.descES : de ? v.descDE : v.descEN
