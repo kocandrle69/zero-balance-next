@@ -57,12 +57,13 @@ export interface PostMeta {
 export const POSTS: PostMeta[] = [
   {
     // Sborník šesti článků z rozhovorů se zahraničními žáky (červenec 2022) —
-    // zatím jen cs, na dev ke schválení. Obálka je provizorní (portrét
-    // z roku 2026, ne z rozhovorů).
+    // zatím jen cs, na dev ke schválení. Obálka: ilustrace chrámu s meditačním
+    // polštářem (mango odkazuje na "pokus s mangem" v kapitole 3).
     slug: 'rozhovory-2022',
     date: '2026-12-29',
-    cover: '/images/Gurudev-6.jpg',
-    coverPos: 'center 20%',
+    cover: '/images/Chram.webp',
+    // výš by socha Buddhy přišla o hlavu
+    coverPos: 'center 8%',
     langs: ['cs'],
     meta: {
       cs: {
