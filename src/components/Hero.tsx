@@ -5,6 +5,7 @@ import Image from 'next/image'
 import styles from './Hero.module.css'
 import { useLang } from '../contexts/LangContext'
 import { Link } from '../i18n/navigation'
+import { GURUDEV_VISIT_ANNOUNCED } from '../lib/gurudevVisit'
 
 const SLIDES = [
   '/images/WEB1.jpg',
@@ -105,6 +106,8 @@ export default function Hero() {
           </div>
         </div>
 
+        {/* Odstavec o návštěvě Gurudeva 2027 — viz lib/gurudevVisit.ts */}
+        {GURUDEV_VISIT_ANNOUNCED && (
         <div className={styles.heroDescSide}>
           {/* /registrace-gurudev (Airtable formulář) je zatím jen na dev —
               dokud nejde na main, vede tenhle CTA na Brevo capture formulář
@@ -117,6 +120,7 @@ export default function Hero() {
             <span className={styles.heroDescCta}>{t('announce_cta')} →</span>
           </Link>
         </div>
+        )}
       </div>
 
       <div className={styles.heroScroll}>

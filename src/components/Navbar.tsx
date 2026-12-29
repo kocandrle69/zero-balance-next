@@ -6,6 +6,7 @@ import { useLang } from '../contexts/LangContext'
 import type { Lang } from '../lib/translations'
 import { Link, useRouter, usePathname } from '../i18n/navigation'
 import AnnouncementBar from './AnnouncementBar'
+import { GURUDEV_VISIT_ANNOUNCED } from '../lib/gurudevVisit'
 
 const LANGUAGES = [
   { code: 'en' as Lang, flag: '🇬🇧', name: 'English',   soon: false },
@@ -69,7 +70,8 @@ export default function Navbar({ translucent = false }: { translucent?: boolean 
 
   return (
     <>
-      <AnnouncementBar />
+      {/* Lišta oznamuje návštěvu Gurudeva 2027 — viz lib/gurudevVisit.ts */}
+      {GURUDEV_VISIT_ANNOUNCED && <AnnouncementBar />}
 
       <nav className={`${styles.nav} ${scrolled ? styles.scrolled : (translucent ? styles.translucent : '')}`} id="nav">
 
